@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "site-to-api",
+    "tier": "Flagship",
+    "hook": "Turn a logged-in web app into a mapped, verified API client",
+    "audience": "SaaS operators and agent builders",
+    "description": "Use when a tool you rely on has no usable API: inventory every function, separate documented from internal endpoints, capture request shapes safely, prove a client against UI baselines, and document refusals instead of guessing.",
+    "files": 2,
+    "bytes": 10162
+  },
+  {
+    "slug": "three-checks",
+    "tier": "Flagship",
+    "hook": "Kill fake strategy before it hardens into copy or plans",
+    "audience": "Founders, marketers, and strategists",
+    "description": "Use before a pitch, positioning claim, offer line, or strategy statement ships: test the opposite, climb the how ladder, and strip value-judgment words to see whether a real choice and mechanism remain.",
+    "files": 2,
+    "bytes": 5529
+  },
+  {
+    "slug": "deepen-the-task",
+    "tier": "Flagship",
+    "hook": "Turn a shallow request into the professional version of the job",
+    "audience": "Operators delegating complex work to AI agents",
+    "description": "Use when a request deserves more than the literal ask: identify what a top professional would add, what primary information they would start from, the exact methods and tools, and how the result will be verified.",
+    "files": 3,
+    "bytes": 13891
+  },
+  {
+    "slug": "browser-work-discipline",
+    "tier": "Flagship",
+    "hook": "Route browser work to the right signed-in session the first time",
+    "audience": "Agent operators using multiple browsers and accounts",
+    "description": "Use for browser-based work that depends on existing sign-ins: name the account, choose the browser that already holds the session, plan owner verification taps up front, and handle takeovers without losing state.",
+    "files": 2,
+    "bytes": 5305
+  },
+  {
+    "slug": "frontier-run",
+    "tier": "Flagship",
+    "hook": "Keep an agent library current with dated, verified frontier evidence",
+    "audience": "AI operators maintaining skills and doctrine",
+    "description": "Use for a recurring evidence sweep: start from production failures and open gaps, rank by expected value, pull primary sources, dedupe against the existing library, debunk adopt candidates, and hold every claim in a ledger with a settling test.",
+    "files": 2,
+    "bytes": 18861
+  },
+  {
+    "slug": "skill-improvement-loop",
+    "tier": "Flagship",
+    "hook": "Improve one skill at a time with evals, never vibes",
+    "audience": "Skill authors and agent-system operators",
+    "description": "Use to improve a skill safely: lock production and synthetic cases plus a grader before editing, work only on copies, keep edits that raise measured pass rates, prove held-out performance, and stage the result for approval.",
+    "files": 2,
+    "bytes": 10489
+  },
+  {
+    "slug": "missing-input-live-check",
+    "tier": "Flagship",
+    "hook": "Prove an account or credential is really missing before calling it a blocker",
+    "audience": "Operators managing launches, accounts, and credentials",
+    "description": "Use before listing an account, enrollment, plan, or credential as missing: check the records an existing account would leave, read the live configuration, distinguish never-created from wrong-account or dead-credential states, and correct false blockers.",
+    "files": 3,
+    "bytes": 7689
+  },
+  {
+    "slug": "service-job-pricing",
+    "tier": "Flagship",
+    "hook": "Price service jobs from burdened labor, materials, and margin math",
+    "audience": "Home-service and field-service operators",
+    "description": "Use to build defensible job quotes: separate labor burden, materials, overhead, tax treatment, and margin; use explicit input slots; and avoid borrowing example numbers into a real quote.",
+    "files": 7,
+    "bytes": 101464
+  },
+  {
+    "slug": "full-gambit",
+    "tier": "Flagship",
+    "hook": "Turn one prospect into a researched, paid-unlock opportunity",
+    "audience": "Agencies and B2B service sellers",
+    "description": "Use for a single-prospect campaign: research the business, build a concrete opportunity around a real gap, protect the full deliverable behind a paid unlock, and track delivery without giving the paid asset away.",
+    "files": 2,
+    "bytes": 35526
+  },
+  {
+    "slug": "review-engine",
+    "tier": "Flagship",
+    "hook": "Reactivate past customers into compliant review requests",
+    "audience": "Local service businesses",
+    "description": "Use to turn completed work into review momentum: segment past customers, personalize each ask to the actual job, respect consent and platform rules, never gate reviews, and track replies and outcomes.",
+    "files": 8,
+    "bytes": 39945
+  },
+  {
+    "slug": "app-dev-team-spec-lead",
+    "tier": "Flagship",
+    "hook": "Freeze the spec before anyone builds the wrong thing",
+    "audience": "Product and engineering teams",
+    "description": "Use at the start of a build or when scope creeps: produce a frozen spec with scope in/out, acceptance criteria, a numbered decision list with defaults, and a sign-off record. Part of the App Dev Team cluster.",
+    "files": 2,
+    "bytes": 5137
+  },
+  {
+    "slug": "app-dev-team-architect",
+    "tier": "Flagship",
+    "hook": "Design data, state, and failure behavior before code",
+    "audience": "Software architects and senior builders",
+    "description": "Use when a frozen spec needs a design: define the data model, state machines, idempotency and evidence models, execution-host choices, and handoff contracts, with ADRs for expensive-to-reverse decisions. Part of the App Dev Team cluster.",
+    "files": 2,
+    "bytes": 5343
+  },
+  {
+    "slug": "app-dev-team-qa-gates-engineer",
+    "tier": "Flagship",
+    "hook": "Prove the build works \u2014 and prove the proof can fail",
+    "audience": "Engineering teams that ship with AI agents",
+    "description": "Use to verify a build with failing-first suites, a gates ratchet against a frozen baseline, mutation checks on critical paths, and explicit PASS, PASS-GATED, FIX, or BLOCK verdicts with evidence. Part of the App Dev Team cluster.",
+    "files": 2,
+    "bytes": 5791
+  },
+  {
+    "slug": "app-dev-team-compliance-security-reviewer",
+    "tier": "Flagship",
+    "hook": "Put compliance and security checks inside the path, not beside it",
+    "audience": "Teams building outreach, data, or third-party integrations",
+    "description": "Use when a build touches outreach, personal data, third-party code, or secrets: specify suppression and consent checks inside the send path, maintain block evidence, and gate third-party intake with security scans. Part of the App Dev Team cluster.",
+    "files": 2,
+    "bytes": 6521
+  },
+  {
+    "slug": "app-dev-team-data-enrichment-engineer",
+    "tier": "Flagship",
+    "hook": "Enrich lists cheapest-source-first with every cent accounted",
+    "audience": "Growth, RevOps, and data teams",
+    "description": "Use to turn raw lists into usable records: run an ordered source waterfall, enforce per-record cost caps, prevent duplicate processing with an exactly-once ledger, and log source, cost, fields gained, and outcome per record. Part of the App Dev Team cluster.",
+    "files": 2,
+    "bytes": 5908
+  },
+  {
+    "slug": "app-dev-team-backend-engineer",
+    "tier": "Strong",
+    "hook": "Build server features where the database enforces the guarantees",
+    "audience": "Backend engineers and agent builders",
+    "description": "Use for server-side feature work: additive idempotent migrations, scoped data stores, domain engines, API and tool registration, and integrations built to survive retries and duplicate deliveries. Part of the App Dev Team cluster.",
+    "files": 2,
+    "bytes": 5599
+  },
+  {
+    "slug": "app-dev-team-frontend-engineer",
+    "tier": "Strong",
+    "hook": "Ship every feature in both product shells, verified signed-in",
+    "audience": "Frontend engineers with web and mobile surfaces",
+    "description": "Use for user-facing features that must exist in two shells or form factors: build from shared partials where possible, place navigation consistently, honor feature flags cleanly, and verify parity signed-in. Part of the App Dev Team cluster.",
+    "files": 2,
+    "bytes": 5349
+  },
+  {
+    "slug": "app-dev-team-release-engineer",
+    "tier": "Strong",
+    "hook": "Ship flag-dark, serialized, and verified \u2014 with rollback named first",
+    "audience": "Release engineers and solo operators",
+    "description": "Use when a gated build is ready to ship: manage flag discipline, run serialized deploys from current main, verify the live result, and name the rollback before execution. Part of the App Dev Team cluster.",
+    "files": 2,
+    "bytes": 5795
+  },
+  {
+    "slug": "app-dev-team-technical-writer",
+    "tier": "Strong",
+    "hook": "Write the evidence pack while the facts are fresh",
+    "audience": "Engineering teams and agent builders",
+    "description": "Use at build end and checkpoints: record what changed, where it lives, what was verified, and what was not, so a future session can reconstruct the work without asking the author. Part of the App Dev Team cluster.",
+    "files": 2,
+    "bytes": 5286
+  },
+  {
+    "slug": "job-photo-linker",
+    "tier": "Strong",
+    "hook": "Link field photos to the right job with metadata, not guesswork",
+    "audience": "Field-service operators and office staff",
+    "description": "Use to organize job photos from device libraries: read timestamps and location metadata carefully, cluster likely site visits, handle edge cases explicitly, and attach photos to jobs with an auditable trail.",
+    "files": 2,
+    "bytes": 6965
+  },
+  {
+    "slug": "after-hours-dispatch",
+    "tier": "Strong",
+    "hook": "Handle after-hours emergencies without waking the wrong person or promising the impossible",
+    "audience": "Service businesses with emergency calls",
+    "description": "Use to run after-hours intake and dispatch: triage urgency in a short call sequence, respect safety limits, price and schedule callouts transparently, and hand the day team a complete record.",
+    "files": 9,
+    "bytes": 102078
+  },
+  {
+    "slug": "lead-intake",
+    "tier": "Strong",
+    "hook": "Turn messy inbound leads into clean, deduped CRM records",
+    "audience": "Service businesses and sales teams",
+    "description": "Use for lead intake from forms, calls, and messages: normalize names, phones, and emails; guard against spreadsheet formula injection; dedupe before creating records; and keep imports dry-run safe.",
+    "files": 2,
+    "bytes": 6717
+  },
+  {
+    "slug": "signal-screen",
+    "tier": "Strong",
+    "hook": "Screen prospects by observable buying signals, not list size",
+    "audience": "B2B sellers and lead researchers",
+    "description": "Use to qualify prospect lists before outreach: score sector fit, decision-maker access, reachability, and live buying signals; apply hard disqualifiers; and keep precision classes honest with measured false-positive rates.",
+    "files": 4,
+    "bytes": 20798
+  },
+  {
+    "slug": "seo-detective",
+    "tier": "Strong",
+    "hook": "Diagnose search movement with evidence before changing anything",
+    "audience": "Site owners, SEOs, and content operators",
+    "description": "Use when rankings or traffic move: separate stale third-party reads from first-party data, date every finding, check decay against seasonality, and state the procedure behind every number.",
+    "files": 2,
+    "bytes": 22083
+  },
+  {
+    "slug": "striking-distance",
+    "tier": "Strong",
+    "hook": "Find the queries already close enough to win",
+    "audience": "Site owners and SEOs with Search Console data",
+    "description": "Use to turn first-party query data into a build list: identify striking-distance queries, separate patch-existing-page work from build-new-page work, and size thresholds from your own impressions instead of borrowed promises.",
+    "files": 2,
+    "bytes": 10910
+  },
+  {
+    "slug": "keyword-page-playbook",
+    "tier": "Strong",
+    "hook": "Pair every proven query cluster with the page that can win it",
+    "audience": "Local and multi-location site owners",
+    "description": "Use to plan content from real query evidence: cluster searches by intent, pair each cluster with one canonical page, apply the elements proven on ranking pages, and refuse pairings where no query evidence exists.",
+    "files": 2,
+    "bytes": 14303
+  },
+  {
+    "slug": "map-pack-grid",
+    "tier": "Strong",
+    "hook": "Measure map-pack visibility on a frozen grid, one lever at a time",
+    "audience": "Local businesses and local SEOs",
+    "description": "Use to track Google map-pack rankings honestly: sample a fixed geographic grid, record costs and dates, distinguish invisible from locked results, and change one ranking lever per cycle so movement has a cause.",
+    "files": 4,
+    "bytes": 23391
+  },
+  {
+    "slug": "render-qa",
+    "tier": "Strong",
+    "hook": "Verify the rendered file, not the intention behind it",
+    "audience": "Video, document, and creative producers",
+    "description": "Use to QA rendered media and files: compare outputs against calibrated thresholds, catch hangs and silent failures in media pipelines, and record measured values with dates instead of eyeballing quality.",
+    "files": 3,
+    "bytes": 25694
+  },
+  {
+    "slug": "market-dominance",
+    "tier": "Strong",
+    "hook": "Win one service cell completely, then expand the map",
+    "audience": "Local service businesses",
+    "description": "Use to choose and attack a geographic market cell: size the prize from real search and ad data, build the proof assets for that cell, route prospects into governed intake, and expand only after the home cell moves.",
+    "files": 12,
+    "bytes": 55779
+  },
+  {
+    "slug": "motion-craft",
+    "tier": "Strong",
+    "hook": "Add interface motion that feels designed, not decorated",
+    "audience": "Web designers and frontend builders",
+    "description": "Use for page and product motion: apply a small set of hand-tuned patterns, consistent easing and duration tokens, and programmatic checks so animation supports comprehension instead of distracting from it.",
+    "files": 3,
+    "bytes": 18210
+  },
+  {
+    "slug": "voice-call-turn-taking",
+    "tier": "Strong",
+    "hook": "Keep voice agents from interrupting, over-talking, or taking the last word",
+    "audience": "Voice-agent builders and operators",
+    "description": "Use when designing or fixing voice interactions: treat silence as compliance, wait for a clear finish, keep replies short, honor listen-only dictation, and never add promises the principal did not state.",
+    "files": 3,
+    "bytes": 3155
+  },
+  {
+    "slug": "urgent-clock-live-check",
+    "tier": "Strong",
+    "hook": "Verify deadlines in the live account before sounding the alarm",
+    "audience": "Operators tracking renewals and expiries",
+    "description": "Use before ranking an expiry or deadline urgent: read the live provider account, separate auto-renewing notes from real alarms, and anchor the next step to the thread the owner last asked about.",
+    "files": 3,
+    "bytes": 3498
+  },
+  {
+    "slug": "external-pack-intake",
+    "tier": "Strong",
+    "hook": "Bring external code and content in without importing its failures",
+    "audience": "Agent operators evaluating packs, repos, and templates",
+    "description": "Use to intake third-party material safely: check for migration and dialect collisions, coordinate and token handling defects, and architectural seams before anything external joins your system.",
+    "files": 3,
+    "bytes": 4655
+  },
+  {
+    "slug": "productization-lane",
+    "tier": "Strong",
+    "hook": "Take a working pilot to a product with gates, not hope",
+    "audience": "Builders turning internal tools into products",
+    "description": "Use to move a pilot through productization gates: prove the served surface works end-to-end, package the offer, set support and update paths, and use eval results \u2014 not demos \u2014 to decide readiness.",
+    "files": 3,
+    "bytes": 19037
+  },
+  {
+    "slug": "roofing-estimating",
+    "tier": "Strong",
+    "hook": "Estimate roofing jobs from verified measures and your own cost records",
+    "audience": "Roofing contractors and estimators",
+    "description": "Use for roofing takeoffs and estimates: require field-verified measures before figures, flag unknown pitch instead of passing it silently, sequence materials and equipment from the takeoff, and price labor from your own job-cost history.",
+    "files": 4,
+    "bytes": 18715
+  },
+  {
+    "slug": "roofing-lead-generation",
+    "tier": "Strong",
+    "hook": "Fill a roofing job board with governed, outreach-ready leads",
+    "audience": "Roofing contractors and growth operators",
+    "description": "Use to generate roofing leads without buying noise: research commercial prospects, mine contacts under a per-contact cost cap, stamp lists not-outreach-ready until enrichment and DNC checks pass, and run a daily content cadence.",
+    "files": 3,
+    "bytes": 22717
+  },
+  {
+    "slug": "website-health",
+    "tier": "Strong",
+    "hook": "Audit a website fleet against dated, real failure records",
+    "audience": "Site owners and web operators",
+    "description": "Use for recurring website health checks: verify HTTPS, sitemap, robots, structured data, and page integrity; apply safe maintenance procedure; and learn from documented fleet failures such as permission-caused outages and missing DNS.",
+    "files": 2,
+    "bytes": 15218
+  },
+  {
+    "slug": "gbp-optimize",
+    "tier": "Strong",
+    "hook": "Run a 30-day Google Business Profile recovery workflow",
+    "audience": "Local businesses and local marketers",
+    "description": "Use to improve a Google Business Profile from a scored audit: fix blockers first, spend effort by points-per-minute, follow a week-by-week plan, and re-audit on day 30 instead of inventing progress.",
+    "files": 2,
+    "bytes": 8549
+  },
+  {
+    "slug": "citation-audit",
+    "tier": "Strong",
+    "hook": "Audit the nine citation surfaces beyond Google \u2014 and fix hours everywhere at once",
+    "audience": "Local businesses and citation managers",
+    "description": "Use to check business listings across directories and aggregators: find missing, unclaimed, and contaminated records; rank fixes by impact; and enforce one ruling for hours and address across every surface.",
+    "files": 2,
+    "bytes": 9010
+  },
+  {
+    "slug": "local-website-growth",
+    "tier": "Strong",
+    "hook": "Grow a local site with voice, service pages, and proof that converts",
+    "audience": "Local service businesses",
+    "description": "Use to build local websites that sound like the operator and convert: write in the business voice, structure service and town pages around real jobs, personalize review asks, and test one change at a time with the before-state recorded.",
+    "files": 2,
+    "bytes": 12025
+  }
+]

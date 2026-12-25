@@ -1,0 +1,11 @@
+name: external_pack_intake
+title: External pack intake
+description: Intake an external code pack against the live codebase before wiring it, proving each module extends shipped code or is absent and refusing invented facts and silent defaults.
+category: Work and knowledge
+include_in_prompt: false
+notes: >
+  Origin: repeated external code packs duplicated shipped systems, collided
+  with shipped migration numbers, used the wrong database dialect, missed
+  project scoping, failed open, stored tokens in plaintext, and invented
+  prices, deadlines, and weights. This skill is the intake gate that checks
+  membership against live code before any wiring.

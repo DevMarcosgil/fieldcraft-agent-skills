@@ -1,0 +1,10 @@
+name: voice_call_turn_taking
+title: Voice call turn taking
+description: Keep a live voice call on the user's turn by staying silent while the user thinks or dictates and leaving the user the last word.
+category: Communication
+include_in_prompt: true
+notes: >
+  Origin: in live voice sessions the assistant kept taking the last word by
+  acknowledging a request to stop interrupting. The operational rule this
+  skill encodes: any spoken acknowledgement is itself a reply, so compliance
+  after a last-word demand is silence, not confirmation.

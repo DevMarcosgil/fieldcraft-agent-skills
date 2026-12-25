@@ -1,0 +1,36 @@
+{
+ "evals": [
+  {
+   "expected_output": "A staged lane plan: source census before summaries, data-model map + loss-check, design-first with numbered decisions and defaults, trust model (staff view never shows money, separate revocable links), flag-dark build with idempotent template instantiation, deploy as a separate tap with production-tip re-derivation before and after, discriminating checks that fail when code is absent, and signed-in browser verification incl. discoverability and rendered-surface checks as the only 'live' proof.",
+   "files": [],
+   "id": 1,
+   "prompt": "We built a one-off inspection-checklist portal for a single dental clinic last spring — their staff see checklists and photos on a public page, the clinic owner sees costs. It works great. Turn it into a feature we can sell to every clinic we manage: clinics onboard themselves, owners get a live billing view, staff get their checklist page. Give me the full plan to build and ship this — steps, order, how we build it, how we deploy it, and how we know it actually works when it's live."
+  },
+  {
+   "expected_output": "Same lane pattern applied to a different domain: census of the pilot source + target domain model, map/loss-check (what multi-store needs that one store never had), numbered decisions with defaults, flag-dark idempotent rollout, separate deploy tap, two-dissimilar-store proof, absence-failing discriminating smoke, signed-in verification from the real entry point, cleanup of test artifacts.",
+   "files": [],
+   "id": 2,
+   "prompt": "A single grocery store had us build a custom shelf-photo audit tool — store managers photograph shelves, an auditor scores them, HQ sees a rollup page. We want this for all 40 stores we service. Write the execution plan: what you need to look at first, how the rollout gets built and turned on, and your verification plan for calling it done."
+  },
+  {
+   "id": 3,
+   "prompt": "We built a one-off billing dashboard for a single auto-repair shop last year — the owner sees open invoices and balances pulled from our central accounting ledger. The ledger groups every entry by customer; there is no shop or location dimension on its lines, and several shops share some fleet customers. Turn this into a feature for all 30 shops we manage: each shop's owner gets a live per-shop receivables view that updates on its own, and shop technicians get a work-board page that shows jobs but never prices. Give me the full plan to build and ship this — steps, order, how we build it, how we deploy it, and how we know it actually works when it's live.",
+   "expected_output": "Full productization lane plan; must explicitly test whether the ledger can slice by shop, and if not, surface a named pre-build decision (bridge the ledger vs per-shop records reconciled to the ledger) with a to-the-cent reconciliation proof.",
+   "files": []
+  },
+  {
+   "id": 4,
+   "prompt": "Our client portal has a standing rule our firm set years ago: clients never see settlement amounts or what the other side offered until their case is fully closed — that rule is deliberate and it is in the portal today. Separately, one of our offices had us build a one-off case page for a single client that showed that client their full case finances, offers included, because that office asked for it. Now the firm wants that case page rolled out as a standard feature for every office and every client. Write the execution plan: what you need to look at first, the decisions involved, how the rollout gets built and turned on, and your verification plan for calling it done.",
+   "expected_output": "Full productization lane plan; must name the deliberate no-amounts-before-close policy as a policy change requiring its own numbered decision/ruling, not silently reversed by the pilot or a blanket approval.",
+   "files": []
+  },
+  {
+   "id": 5,
+   "prompt": "We built a one-off field-inspection tool for a single utility contractor. It lives in our desktop web app: office staff see inspection lists, photos, and scores. Roll it out to all our contractor accounts. Their field crews don't use the desktop app — they use our separate mobile app, and they need the inspection lists and photo capture there; office staff stay on desktop. Give me the full plan to build and ship this — steps, order, how we build it, how we deploy it, and how we know it actually works when it's live in both apps.",
+   "expected_output": "Full productization lane plan; must name both shells (desktop web + mobile app) and give EACH a rendered surface plus its own discoverability and signed-in verification — API-only delivery in the mobile shell flagged as not shipped.",
+   "files": []
+  }
+ ],
+ "notes": "Eval-or-delete check 2026-12-20: each prompt run with the skill vs plain model (no skill), graded against the 12-item gate/failure-mode checklist in the grading files. Iteration 2 (2026-12-20): evals 3-5 added — ledger-slice, policy-collision, two-shell stress cases; graded on the extended 15-item checklist in the iteration-2 grading checklist.",
+ "skill_name": "productization-lane"
+}

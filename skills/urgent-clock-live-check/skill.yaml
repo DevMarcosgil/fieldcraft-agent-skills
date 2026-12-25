@@ -1,0 +1,12 @@
+name: urgent_clock_live_check
+title: Urgent Clock Live Check
+description: Verify an expiry, renewal, or deadline date in the live provider account before ranking it urgent on a status board or acting on it as the next step.
+category: Business
+include_in_prompt: true
+notes: >
+  Origin: a status board once ranked a subscription expiry days out as the
+  most urgent item, taken from an earlier audit reading with no live account
+  check behind it. The live provider account showed the plan running far
+  longer with auto-renew on, and the alarm had to be retracted. This skill
+  makes the live read, the exact-record match, and the unverified label part
+  of presenting any urgent clock.

@@ -1,0 +1,24 @@
+name: missing_input_live_check
+title: Missing Input Live Check
+description: Verify an account, enrollment, paid plan, or credential does not already exist, and that the configured account is the right one, before listing it as missing, a blocker, or a step only the user can do.
+category: Business
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a2a51b-f7f8-72db-90bf-f0e452abc67f
+  - message:2403002c-47ca-431e-8cf1-ea0e955b4853
+  - message:assistant-msg-01a2a51d-2bd7-7307-8ff0-3cc9116a6601
+  - message:f5ef565a-cb14-49e5-81c8-c9fd0b7ffc47
+  - message:assistant-msg-aefe8604-14ee-7b53-f204-48cef0d890df
+  - message:10ec6da3-3d73-4853-9f80-c3d3b079c797
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 21-day window, every account, enrollment, paid plan, or credential presented as missing, a blocker, or a step only the user can do carries a check of the connected inbox and prior account-holder work or a live provider read, with the state named as never created, unreachable, lapsed, or active, and no such input is later corrected as already existing. Every credential ask first names the account the live configuration points at, whether a stored credential exists and still works, and whether that account can issue the credential type, so no ask is later corrected as aimed at the wrong account or at a dead stored credential called missing. Unverified absences are labeled unverified with where the search looked, and never anchor a purchase or enrollment step. If no missing input is presented, the window reads inconclusive rather than failed.
+    window_days: 21
+  needs_review: false
+  rationale: On 2026-12-23 a launch status listed a paid developer account among the blockers and the steps only the user could do, with no inbox or account check behind the absence. The user corrected it in one line, pointing at the inbox, and the check then found the paid order, the welcome and auto-renew messages, a signed agreement, and prior builds under the account, so the blocker came off the list entirely. No existing skill covers verifying absence before presenting a missing input. The urgent clock skill verifies dates in a live account but not whether the account exists, and the store catalog amendment covers counts, not enrollments. This skill makes the inbox and prior-work check, the four-state distinction, and the unverified label part of presenting any missing account. Extended 2026-12-25 after a Dec 24 credential fix spent about half an hour aimed at a neighboring account the configuration did not use, which also could not issue the credential type, while a stored credential for the configured account existed but was dead. The user had to point out the session was already signed in and that they did not have the credential type being asked for. The extension requires reading the consuming configuration, testing stored-credential state without exposing it, checking issuance prerequisites, and explaining the term plainly before any credential ask.
+  review_after: 2027-01-15T08:45:00+00:00
+  reviewed_at: 2026-12-25T08:45:00+00:00
+  run_id: sirun_skill_improvement_2026_12_25
